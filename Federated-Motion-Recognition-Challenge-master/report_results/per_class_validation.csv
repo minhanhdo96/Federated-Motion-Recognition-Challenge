@@ -1,0 +1,7 @@
+activity,records,FedAvg supplied,FedAvg tuned (best),Ours
+walking,272,0.5221,0.9730,0.9828
+upstairs,211,0.7741,0.6477,0.7852
+downstairs,191,0.3124,0.6684,0.8848
+sitting,229,0.0000,0.8166,0.9549
+standing,247,1.0000,0.5857,0.9487
+lying,252,0.5238,0.9974,1.0000

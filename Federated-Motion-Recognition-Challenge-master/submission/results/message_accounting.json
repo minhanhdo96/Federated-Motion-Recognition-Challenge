@@ -1,0 +1,11 @@
+{
+  "header_bytes_per_message": 8,
+  "row_scale_bytes_per_message": 160,
+  "quantized_rows": 40,
+  "download_message_bytes": 16078,
+  "upload_message_bytes": 6987,
+  "round_bytes": 115325,
+  "auxiliary_bytes_per_round": 1680,
+  "client_residual_bytes_not_sent": 72728,
+  "fedavg_round_bytes": 745120
+}

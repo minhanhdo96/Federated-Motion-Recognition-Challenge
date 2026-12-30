@@ -1,0 +1,4 @@
+tier,FedAvg supplied,FedAvg tuned (best),Ours
+low,0.5789,0.8296,0.9512
+medium,0.5396,0.8434,0.9393
+high,0.5645,0.8387,0.9551

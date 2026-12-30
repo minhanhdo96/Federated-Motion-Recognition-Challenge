@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+.DS_Store
+
+# Training results: train.py writes outputs/<label>-<timestamp>/ per run.
+outputs/
+runs/
+
+# Plots: regenerate with plot_train_data.py. The train_*.npz splits stay tracked,
+# since reproducing the results needs those exact distributions.
+figures/

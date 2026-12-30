@@ -1,0 +1,4 @@
+seed,server model (fp32),phone model (7-bit),worst validation person,best validation person
+101,0.9394,0.9372,0.8369,1.0000
+202,0.9237,0.9265,0.8308,1.0000
+303,0.9337,0.9365,0.8308,1.0000

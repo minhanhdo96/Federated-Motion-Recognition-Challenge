@@ -1,0 +1,6 @@
+auxiliary state,purpose,bytes per message,bytes over 360 messages
+magic byte and bit width,decoding,2,720
+round number,learning-rate schedule,2,720
+record count n_k (zero in downloads),aggregation weight,4,1440
+float16 min and step for 40 rows,dequantization,160,57600
+**total**,1.5% of traffic,168,60480

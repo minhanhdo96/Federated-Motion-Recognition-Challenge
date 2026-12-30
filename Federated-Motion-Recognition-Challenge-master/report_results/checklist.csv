@@ -1,0 +1,23 @@
+criterion,status,evidence
+Fixed architecture 561-32-6,PASS,"18,182 parameters"
+Communication at most 4 MiB,PASS,"4,151,700 of 4,194,304 B"
+At most 40 rounds,PASS,36 rounds
+Fixed five-client schedule,PASS,every round of all seeds matches smartphone_scenario.json
+Tier example allowances,PASS,every participation of all seeds
+Batch size at most 64,PASS,batch 32
+Every message metered (1 download + 1 upload per participation),PASS,360 messages per seed
+"One frozen configuration for seeds 101, 202, 303",PASS,only the seed differs
+Final model submitted (no best-seed or best-checkpoint selection),PASS,submission.csv = final model of seed 101
+Submission format,PASS,"2947 rows; test.npz has only ['id', 'x']"
+Reproducible; no state carried between runs,PASS,seed 101 rerun after all other runs sends identical messages
+Rerun command reproduces this notebook,PASS,python submission/train.py --seed 101 / 202 / 303
+Fair FedAvg comparison,PASS,section 5
+One ablation,PASS,section 6
+Experiment log,PASS,report_results/experiment_log.csv
+Dependencies and one configuration file,PASS,report_results/
+Each configuration on at most 3 seeds,PASS,"seeds 101, 202, 303"
+Hyperparameter search at most 12 configurations,**NOT MET**,"60 for ours, 60 for the FedAvg baseline: see section 8"
+No validation/test data used for training,CHECK YOURSELF,read the runner: only train.npz creates clients
+"No label lookup, no external data",CHECK YOURSELF,your signed declaration (section 9)
+Kaggle: at most 2 submissions per day,CHECK YOURSELF,your Kaggle submission page
+"Report, team names, source code upload",CHECK YOURSELF,you write and submit these

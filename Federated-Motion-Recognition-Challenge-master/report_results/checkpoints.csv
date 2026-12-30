@@ -1,0 +1,4 @@
+cap,Ours,FedAvg tuned (best),FedAvg supplied
+25% of 4 MiB,0.8578 (round 9),0.6006 (round 1),0.2603 (round 1)
+50% of 4 MiB,0.9066 (round 18),0.7304 (round 2),0.4313 (round 2)
+100% of 4 MiB,0.9322 (round 36),0.7932 (round 5),0.5307 (round 5)

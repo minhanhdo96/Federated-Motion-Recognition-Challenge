@@ -1,0 +1,359 @@
+{
+  "scenario_id": "smartphone_v2_one_epoch_reference",
+  "communication_budget_bytes": 4194304,
+  "max_rounds": 40,
+  "clients_per_round": 5,
+  "profiles": {
+    "29": {
+      "tier": "low",
+      "example_budget_per_participation": 400
+    },
+    "17": {
+      "tier": "low",
+      "example_budget_per_participation": 400
+    },
+    "26": {
+      "tier": "low",
+      "example_budget_per_participation": 400
+    },
+    "19": {
+      "tier": "low",
+      "example_budget_per_participation": 400
+    },
+    "28": {
+      "tier": "low",
+      "example_budget_per_participation": 400
+    },
+    "15": {
+      "tier": "low",
+      "example_budget_per_participation": 400
+    },
+    "23": {
+      "tier": "medium",
+      "example_budget_per_participation": 700
+    },
+    "14": {
+      "tier": "medium",
+      "example_budget_per_participation": 700
+    },
+    "3": {
+      "tier": "medium",
+      "example_budget_per_participation": 700
+    },
+    "8": {
+      "tier": "medium",
+      "example_budget_per_participation": 700
+    },
+    "7": {
+      "tier": "medium",
+      "example_budget_per_participation": 700
+    },
+    "11": {
+      "tier": "medium",
+      "example_budget_per_participation": 700
+    },
+    "30": {
+      "tier": "high",
+      "example_budget_per_participation": 1750
+    },
+    "5": {
+      "tier": "high",
+      "example_budget_per_participation": 1750
+    },
+    "27": {
+      "tier": "high",
+      "example_budget_per_participation": 1750
+    },
+    "16": {
+      "tier": "high",
+      "example_budget_per_participation": 1750
+    },
+    "21": {
+      "tier": "high",
+      "example_budget_per_participation": 1750
+    }
+  },
+  "schedule": [
+    [
+      26,
+      17,
+      14,
+      8,
+      30
+    ],
+    [
+      7,
+      11,
+      5,
+      23,
+      3
+    ],
+    [
+      30,
+      11,
+      27,
+      28,
+      14
+    ],
+    [
+      17,
+      19,
+      29,
+      3,
+      26
+    ],
+    [
+      14,
+      5,
+      17,
+      29,
+      16
+    ],
+    [
+      28,
+      11,
+      30,
+      27,
+      16
+    ],
+    [
+      21,
+      11,
+      15,
+      3,
+      7
+    ],
+    [
+      5,
+      14,
+      19,
+      21,
+      11
+    ],
+    [
+      17,
+      29,
+      26,
+      27,
+      5
+    ],
+    [
+      16,
+      21,
+      15,
+      5,
+      27
+    ],
+    [
+      14,
+      16,
+      28,
+      5,
+      23
+    ],
+    [
+      16,
+      14,
+      5,
+      15,
+      30
+    ],
+    [
+      28,
+      8,
+      14,
+      19,
+      21
+    ],
+    [
+      21,
+      17,
+      16,
+      3,
+      8
+    ],
+    [
+      26,
+      8,
+      27,
+      17,
+      14
+    ],
+    [
+      29,
+      30,
+      27,
+      7,
+      3
+    ],
+    [
+      14,
+      15,
+      5,
+      30,
+      28
+    ],
+    [
+      5,
+      15,
+      26,
+      8,
+      30
+    ],
+    [
+      28,
+      19,
+      15,
+      30,
+      26
+    ],
+    [
+      3,
+      27,
+      5,
+      29,
+      11
+    ],
+    [
+      28,
+      15,
+      5,
+      30,
+      17
+    ],
+    [
+      11,
+      23,
+      17,
+      8,
+      21
+    ],
+    [
+      15,
+      28,
+      5,
+      23,
+      27
+    ],
+    [
+      27,
+      7,
+      17,
+      5,
+      19
+    ],
+    [
+      7,
+      29,
+      19,
+      30,
+      3
+    ],
+    [
+      26,
+      15,
+      19,
+      27,
+      28
+    ],
+    [
+      28,
+      15,
+      8,
+      26,
+      11
+    ],
+    [
+      7,
+      3,
+      30,
+      8,
+      11
+    ],
+    [
+      17,
+      26,
+      30,
+      7,
+      16
+    ],
+    [
+      11,
+      28,
+      5,
+      17,
+      7
+    ],
+    [
+      26,
+      3,
+      16,
+      7,
+      28
+    ],
+    [
+      8,
+      11,
+      7,
+      3,
+      30
+    ],
+    [
+      14,
+      3,
+      15,
+      16,
+      21
+    ],
+    [
+      14,
+      3,
+      8,
+      30,
+      19
+    ],
+    [
+      14,
+      19,
+      5,
+      7,
+      27
+    ],
+    [
+      16,
+      17,
+      23,
+      8,
+      21
+    ],
+    [
+      11,
+      19,
+      21,
+      14,
+      15
+    ],
+    [
+      16,
+      23,
+      30,
+      3,
+      27
+    ],
+    [
+      11,
+      29,
+      8,
+      19,
+      7
+    ],
+    [
+      19,
+      17,
+      8,
+      15,
+      27
+    ]
+  ],
+  "note": "Synthetic compute allowances, not measured phone capabilities. Schedule and tier assignment are independent of training seed."
+}
