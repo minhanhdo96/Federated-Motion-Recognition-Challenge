@@ -2,7 +2,7 @@
 
 ## Team and algorithm
 
-- **Team members:** _[fill in, up to two names]_
+- **Team members:** _Thi Minh Anh DO_
 - **Method name:** QuantFedAvgM-AdamLocal (quantized FedAvg with server momentum and Adam local training)
 - **Frozen configuration:** [frozen_config.json](frozen_config.json)
 - **Kaggle score:** 0.95 (our submission; test labels are not available locally, so this is not reproduced here)
@@ -198,4 +198,4 @@ python submission/experiments.py --replay-search
 - Optimization uses `train.npz` only. `validation.npz` is used for selection and reporting. `test.npz` features are used only for final predictions.
 - AI assistance: an AI coding assistant was used to prepare code, experiments and this report draft. _[Adjust to your course's disclosure policy.]_
 
-_[Signed by team members]_
+_Thi Minh Anh DO_
