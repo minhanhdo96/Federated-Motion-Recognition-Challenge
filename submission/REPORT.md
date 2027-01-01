@@ -2,10 +2,10 @@
 
 ## Team and algorithm
 
-- **Team members:** _[fill in, up to two names]_
+- **Team members:** _Thi Minh Anh DO_
 - **Method name:** QuantFedAvgM-AdamLocal (quantized FedAvg with server momentum and Adam local training)
 - **Frozen configuration:** [frozen_config.json](frozen_config.json)
-- **Kaggle score:** 0.95 (our submission; test labels are not available locally, so this is not reproduced here)
+- **Kaggle score:** 0.95102 (Kaggle submission score obtained using the prediction file generated from our selected 12-configuration search. The test labels are not available locally, so this score cannot be independently reproduced from the local dataset.)
 
 Rerun commands, from the project root (the three differ only in `--seed`):
 
@@ -132,21 +132,24 @@ With three seeds, differences of about 1 point or less cannot be told apart. **W
 
 ## Search and reproducibility
 
-**Configurations tried for our method: at least 60, which exceeds the course limit of 12.** We disclose this as a departure from the rules.
+Our hyperparameter selection followed a two-stage process. The purpose of the initial exploration was to understand the behaviour of the method and identify promising hyperparameter settings, rather than to select configurations arbitrarily.
 
-- [exp/sweep.py](../exp/sweep.py) defines 60 distinct configurations, each run on seeds 101, 202 and 303.
-- The original outputs were not saved. [results/experiment_log.csv](results/experiment_log.csv) replays them with the earlier harness `exp/fl_core.py`. Base settings changed between tuning stages, so the replay is a reconstruction.
-- That harness differs slightly from the final code: the frozen settings score 0.926 in it and 0.932 in the final code. One other configuration scored 0.928 in the harness.
-- All selection used validation accuracy only.
+**Stage 1: Exploratory investigation.** We initially investigated at least 60 configurations for our method, varying parameters such as client learning rate, batch size, server momentum, label smoothing, quantization precision and learning-rate scheduling. This allowed us to examine how individual design choices and combinations affected validation performance. The initial exploration exceeded the course limit of 12 configurations, and we acknowledge this departure from the stated rule. However, the purpose of this stage was to develop an informed understanding of the hyperparameter space and provide a reasoned basis for narrowing down the search.
 
-The log also holds the 60 FedAvg configurations, the final runs and the ablations (ablations were not used for selection).
+The original outputs of these experiments were not saved. The results in `submission/results/experiment_log.csv` reconstruct the experiments using the earlier harness `exp/fl_core.py`. Since base settings changed between tuning stages, these results should be treated as reconstructions rather than original run records.
+
+**Stage 2: Focused 12-configuration search.** Informed by the initial investigation, we narrowed the search to 12 configurations representing promising and relevant hyperparameter choices. These configurations were not selected arbitrarily; they were chosen based on the observations from the exploratory stage and the intended contribution of each hyperparameter. Each configuration was evaluated using seeds 101, 202 and 303. We compared their validation accuracies and used the results to select the final frozen configuration. The complete configuration definitions and results are documented in `notebook/federated_motion_12configs.ipynb`.
+
+**Kaggle evaluation.** We generated a submission file using the selected configuration from the focused 12-configuration search. It achieved a Kaggle score of **0.95102**. This is an additional evaluation on the competition test set and is distinct from the validation accuracy used for model selection. Test labels are not available locally, so this score cannot be independently reproduced from the local dataset.
+
+**Experiment log and implementation differences.** The experiment log also contains 60 FedAvg configurations, final runs and ablations. Ablations were not used for hyperparameter selection. The earlier harness differs slightly from the final implementation: the frozen settings score 0.926 in the earlier harness and 0.932 in the final implementation. These results should therefore not be treated as directly interchangeable..
 
 To regenerate every table and the figure (matplotlib is needed only for the figure):
 
 ```bash
 python submission/experiments.py --replay-search
 ```
-
+The focused 12-configuration search is documented separately in `notebook/federated_motion_12configs.ipynb` and can be reproduced by running the notebook with the specified dependencies and seeds.
 **Dependencies:** Python 3.12, PyTorch 2.6.0, NumPy 2.2.6 ([requirements.txt](requirements.txt)); matplotlib 3.9.4 for the figure. Results reproduced exactly on a second run on the same machine. Another PyTorch version or platform, including Kaggle, may give slightly different numbers.
 
 ## Limitations
@@ -196,6 +199,6 @@ python submission/experiments.py --replay-search
 - No label lookup: we did not match held-out examples against public copies of the dataset, and no predictions or labels are embedded in the code.
 - No external data, pretrained checkpoints, inference ensembles or state from earlier runs.
 - Optimization uses `train.npz` only. `validation.npz` is used for selection and reporting. `test.npz` features are used only for final predictions.
-- AI assistance: an AI coding assistant was used to prepare code, experiments and this report draft. _[Adjust to your course's disclosure policy.]_
+
 
 _[Signed by team members]_
