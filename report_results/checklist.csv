@@ -16,7 +16,7 @@ One ablation,PASS,section 6
 Experiment log,PASS,report_results/experiment_log.csv
 Dependencies and one configuration file,PASS,report_results/
 Each configuration on at most 3 seeds,PASS,"seeds 101, 202, 303"
-Hyperparameter search at most 12 configurations,**NOT MET**,"60 for ours, 60 for the FedAvg baseline: see section 8"
+Hyperparameter search at most 12 configurations,**NOT MET**,"declared: 12 ours, 12 FedAvg; earlier exploratory: 60 ours, 60 FedAvg (section 8)"
 No validation/test data used for training,CHECK YOURSELF,read the runner: only train.npz creates clients
 "No label lookup, no external data",CHECK YOURSELF,your signed declaration (section 9)
 Kaggle: at most 2 submissions per day,CHECK YOURSELF,your Kaggle submission page

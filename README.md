@@ -11,7 +11,7 @@ Method: **QuantFedAvgM-AdamLocal**. Settings are in [submission/frozen_config.js
 | [submission/](submission) | Source code to hand in: `train.py`, settings and dependencies. Also optional extras: `experiments.py` and its `results/`, and a draft `REPORT.md` |
 | [ref_starter/](ref_starter) | Course starter: data, phone scenario, message meter, tracker and FedAvg baseline. Needed to run |
 | [exp/](exp) | Tuning code used to choose the settings (`sweep.py`, `fl_core.py`) |
-| [notebook/](notebook) | `federated_motion_report.ipynb` (same method, plus comparison, ablation, limitations and checklist for the report) and an older copy of the Kaggle notebook. Not needed to run `train.py` |
+| [notebook/](notebook) | `federated_motion_12configs.ipynb` (declared 12-configuration search; saves to `search12_results/`), `federated_motion_report.ipynb` (comparison, ablation, limitations and checklist for the report) and an older copy of the Kaggle notebook. Not needed to run `train.py` |
 | [report_results/](report_results) | Tables, figure, experiment log and checklist created by the report notebook |
 | [runs/](runs) | Output of training runs: logs, checkpoints and predictions. Can be recreated |
 | `.venv/` | Local Python environment. Do not hand in |

@@ -1,184 +1,40 @@
 configuration_id,algorithm,configuration,seed,validation_accuracy,bytes,examples_processed,notes
-fedavg-01,FedAvg,lr=0.01; batch_size=16; work=epoch,101,0.702568,3725600,8674,FedAvg tuning
-fedavg-01,FedAvg,lr=0.01; batch_size=16; work=epoch,202,0.68331,3725600,8674,FedAvg tuning
-fedavg-01,FedAvg,lr=0.01; batch_size=16; work=epoch,303,0.607703,3725600,8674,FedAvg tuning
-fedavg-02,FedAvg,lr=0.01; batch_size=16; work=allowance,101,0.791726,3725600,21100,FedAvg tuning
-fedavg-02,FedAvg,lr=0.01; batch_size=16; work=allowance,202,0.768188,3725600,21100,FedAvg tuning
-fedavg-02,FedAvg,lr=0.01; batch_size=16; work=allowance,303,0.756063,3725600,21100,FedAvg tuning
-fedavg-03,FedAvg,lr=0.01; batch_size=32; work=epoch,101,0.60913,3725600,8674,FedAvg tuning
-fedavg-03,FedAvg,lr=0.01; batch_size=32; work=epoch,202,0.483595,3725600,8674,FedAvg tuning
-fedavg-03,FedAvg,lr=0.01; batch_size=32; work=epoch,303,0.354494,3725600,8674,FedAvg tuning
-fedavg-04,FedAvg,lr=0.01; batch_size=32; work=allowance,101,0.736805,3725600,21100,FedAvg tuning
-fedavg-04,FedAvg,lr=0.01; batch_size=32; work=allowance,202,0.685449,3725600,21100,FedAvg tuning
-fedavg-04,FedAvg,lr=0.01; batch_size=32; work=allowance,303,0.728245,3725600,21100,FedAvg tuning
-fedavg-05,FedAvg,lr=0.01; batch_size=64; work=epoch,101,0.42796,3725600,8674,FedAvg tuning
-fedavg-05,FedAvg,lr=0.01; batch_size=64; work=epoch,202,0.21826,3725600,8674,FedAvg tuning
-fedavg-05,FedAvg,lr=0.01; batch_size=64; work=epoch,303,0.291726,3725600,8674,FedAvg tuning
-fedavg-06,FedAvg,lr=0.01; batch_size=64; work=allowance,101,0.649073,3725600,21100,FedAvg tuning
-fedavg-06,FedAvg,lr=0.01; batch_size=64; work=allowance,202,0.547076,3725600,21100,FedAvg tuning
-fedavg-06,FedAvg,lr=0.01; batch_size=64; work=allowance,303,0.547789,3725600,21100,FedAvg tuning
-fedavg-07,FedAvg,lr=0.02; batch_size=16; work=epoch,101,0.723966,3725600,8674,FedAvg tuning
-fedavg-07,FedAvg,lr=0.02; batch_size=16; work=epoch,202,0.756776,3725600,8674,FedAvg tuning
-fedavg-07,FedAvg,lr=0.02; batch_size=16; work=epoch,303,0.673324,3725600,8674,FedAvg tuning
-fedavg-08,FedAvg,lr=0.02; batch_size=16; work=allowance,101,0.805278,3725600,21100,FedAvg tuning
-fedavg-08,FedAvg,lr=0.02; batch_size=16; work=allowance,202,0.810271,3725600,21100,FedAvg tuning
-fedavg-08,FedAvg,lr=0.02; batch_size=16; work=allowance,303,0.730385,3725600,21100,FedAvg tuning
-fedavg-09,FedAvg,lr=0.02; batch_size=32; work=epoch,101,0.688302,3725600,8674,FedAvg tuning
-fedavg-09,FedAvg,lr=0.02; batch_size=32; work=epoch,202,0.694009,3725600,8674,FedAvg tuning
-fedavg-09,FedAvg,lr=0.02; batch_size=32; work=epoch,303,0.554922,3725600,8674,FedAvg tuning
-fedavg-10,FedAvg,lr=0.02; batch_size=32; work=allowance,101,0.78816,3725600,21100,FedAvg tuning
-fedavg-10,FedAvg,lr=0.02; batch_size=32; work=allowance,202,0.792439,3725600,21100,FedAvg tuning
-fedavg-10,FedAvg,lr=0.02; batch_size=32; work=allowance,303,0.776034,3725600,21100,FedAvg tuning
-fedavg-11,FedAvg,lr=0.02; batch_size=64; work=epoch,101,0.614836,3725600,8674,FedAvg tuning
-fedavg-11,FedAvg,lr=0.02; batch_size=64; work=epoch,202,0.474322,3725600,8674,FedAvg tuning
-fedavg-11,FedAvg,lr=0.02; batch_size=64; work=epoch,303,0.328103,3725600,8674,FedAvg tuning
-fedavg-12,FedAvg,lr=0.02; batch_size=64; work=allowance,101,0.754636,3725600,21100,FedAvg tuning
-fedavg-12,FedAvg,lr=0.02; batch_size=64; work=allowance,202,0.689016,3725600,21100,FedAvg tuning
-fedavg-12,FedAvg,lr=0.02; batch_size=64; work=allowance,303,0.719686,3725600,21100,FedAvg tuning
-fedavg-13,FedAvg,lr=0.03; batch_size=16; work=epoch,101,0.712554,3725600,8674,FedAvg tuning
-fedavg-13,FedAvg,lr=0.03; batch_size=16; work=epoch,202,0.799572,3725600,8674,FedAvg tuning
-fedavg-13,FedAvg,lr=0.03; batch_size=16; work=epoch,303,0.676177,3725600,8674,FedAvg tuning
-fedavg-14,FedAvg,lr=0.03; batch_size=16; work=allowance,101,0.801712,3725600,21100,FedAvg tuning
-fedavg-14,FedAvg,lr=0.03; batch_size=16; work=allowance,202,0.827389,3725600,21100,FedAvg tuning
-fedavg-14,FedAvg,lr=0.03; batch_size=16; work=allowance,303,0.71398,3725600,21100,FedAvg tuning
-fedavg-15,FedAvg,lr=0.03; batch_size=32; work=epoch,101,0.711127,3725600,8674,FedAvg tuning
-fedavg-15,FedAvg,lr=0.03; batch_size=32; work=epoch,202,0.733952,3725600,8674,FedAvg tuning
-fedavg-15,FedAvg,lr=0.03; batch_size=32; work=epoch,303,0.671897,3725600,8674,FedAvg tuning
-fedavg-16,FedAvg,lr=0.03; batch_size=32; work=allowance,101,0.800285,3725600,21100,FedAvg tuning
-fedavg-16,FedAvg,lr=0.03; batch_size=32; work=allowance,202,0.796719,3725600,21100,FedAvg tuning
-fedavg-16,FedAvg,lr=0.03; batch_size=32; work=allowance,303,0.766048,3725600,21100,FedAvg tuning
-fedavg-17,FedAvg,lr=0.03; batch_size=64; work=epoch,101,0.667618,3725600,8674,supplied reference settings
-fedavg-17,FedAvg,lr=0.03; batch_size=64; work=epoch,202,0.549929,3725600,8674,supplied reference settings
-fedavg-17,FedAvg,lr=0.03; batch_size=64; work=epoch,303,0.374465,3725600,8674,supplied reference settings
-fedavg-18,FedAvg,lr=0.03; batch_size=64; work=allowance,101,0.768188,3725600,21100,FedAvg tuning
-fedavg-18,FedAvg,lr=0.03; batch_size=64; work=allowance,202,0.737518,3725600,21100,FedAvg tuning
-fedavg-18,FedAvg,lr=0.03; batch_size=64; work=allowance,303,0.696148,3725600,21100,FedAvg tuning
-fedavg-19,FedAvg,lr=0.05; batch_size=16; work=epoch,101,0.720399,3725600,8674,FedAvg tuning
-fedavg-19,FedAvg,lr=0.05; batch_size=16; work=epoch,202,0.808845,3725600,8674,FedAvg tuning
-fedavg-19,FedAvg,lr=0.05; batch_size=16; work=epoch,303,0.701854,3725600,8674,FedAvg tuning
-fedavg-20,FedAvg,lr=0.05; batch_size=16; work=allowance,101,0.82525,3725600,21100,FedAvg tuning
-fedavg-20,FedAvg,lr=0.05; batch_size=16; work=allowance,202,0.834522,3725600,21100,FedAvg tuning
-fedavg-20,FedAvg,lr=0.05; batch_size=16; work=allowance,303,0.719686,3725600,21100,FedAvg tuning
-fedavg-21,FedAvg,lr=0.05; batch_size=32; work=epoch,101,0.727532,3725600,8674,FedAvg tuning
-fedavg-21,FedAvg,lr=0.05; batch_size=32; work=epoch,202,0.778887,3725600,8674,FedAvg tuning
-fedavg-21,FedAvg,lr=0.05; batch_size=32; work=epoch,303,0.652639,3725600,8674,FedAvg tuning
-fedavg-22,FedAvg,lr=0.05; batch_size=32; work=allowance,101,0.799572,3725600,21100,FedAvg tuning
-fedavg-22,FedAvg,lr=0.05; batch_size=32; work=allowance,202,0.815264,3725600,21100,FedAvg tuning
-fedavg-22,FedAvg,lr=0.05; batch_size=32; work=allowance,303,0.733952,3725600,21100,FedAvg tuning
-fedavg-23,FedAvg,lr=0.05; batch_size=64; work=epoch,101,0.626961,3725600,8674,FedAvg tuning
-fedavg-23,FedAvg,lr=0.05; batch_size=64; work=epoch,202,0.557775,3725600,8674,FedAvg tuning
-fedavg-23,FedAvg,lr=0.05; batch_size=64; work=epoch,303,0.500713,3725600,8674,FedAvg tuning
-fedavg-24,FedAvg,lr=0.05; batch_size=64; work=allowance,101,0.729672,3725600,21100,FedAvg tuning
-fedavg-24,FedAvg,lr=0.05; batch_size=64; work=allowance,202,0.738944,3725600,21100,FedAvg tuning
-fedavg-24,FedAvg,lr=0.05; batch_size=64; work=allowance,303,0.687589,3725600,21100,FedAvg tuning
-fedavg-25,FedAvg,lr=0.1; batch_size=16; work=epoch,101,0.724679,3725600,8674,FedAvg tuning
-fedavg-25,FedAvg,lr=0.1; batch_size=16; work=epoch,202,0.7097,3725600,8674,FedAvg tuning
-fedavg-25,FedAvg,lr=0.1; batch_size=16; work=epoch,303,0.713267,3725600,8674,FedAvg tuning
-fedavg-26,FedAvg,lr=0.1; batch_size=16; work=allowance,101,0.710414,3725600,21100,FedAvg tuning
-fedavg-26,FedAvg,lr=0.1; batch_size=16; work=allowance,202,0.820257,3725600,21100,FedAvg tuning
-fedavg-26,FedAvg,lr=0.1; batch_size=16; work=allowance,303,0.82311,3725600,21100,FedAvg tuning
-fedavg-27,FedAvg,lr=0.1; batch_size=32; work=epoch,101,0.718973,3725600,8674,FedAvg tuning
-fedavg-27,FedAvg,lr=0.1; batch_size=32; work=epoch,202,0.684736,3725600,8674,FedAvg tuning
-fedavg-27,FedAvg,lr=0.1; batch_size=32; work=epoch,303,0.654066,3725600,8674,FedAvg tuning
-fedavg-28,FedAvg,lr=0.1; batch_size=32; work=allowance,101,0.78388,3725600,21100,FedAvg tuning
-fedavg-28,FedAvg,lr=0.1; batch_size=32; work=allowance,202,0.810984,3725600,21100,FedAvg tuning
-fedavg-28,FedAvg,lr=0.1; batch_size=32; work=allowance,303,0.703994,3725600,21100,FedAvg tuning
-fedavg-29,FedAvg,lr=0.1; batch_size=64; work=epoch,101,0.564194,3725600,8674,FedAvg tuning
-fedavg-29,FedAvg,lr=0.1; batch_size=64; work=epoch,202,0.53923,3725600,8674,FedAvg tuning
-fedavg-29,FedAvg,lr=0.1; batch_size=64; work=epoch,303,0.457917,3725600,8674,FedAvg tuning
-fedavg-30,FedAvg,lr=0.1; batch_size=64; work=allowance,101,0.813837,3725600,21100,FedAvg tuning
-fedavg-30,FedAvg,lr=0.1; batch_size=64; work=allowance,202,0.707561,3725600,21100,FedAvg tuning
-fedavg-30,FedAvg,lr=0.1; batch_size=64; work=allowance,303,0.714693,3725600,21100,FedAvg tuning
-fedavg-31,FedAvg,lr=0.15; batch_size=16; work=epoch,101,0.485735,3725600,8674,FedAvg tuning
-fedavg-31,FedAvg,lr=0.15; batch_size=16; work=epoch,202,0.395863,3725600,8674,FedAvg tuning
-fedavg-31,FedAvg,lr=0.15; batch_size=16; work=epoch,303,0.472183,3725600,8674,FedAvg tuning
-fedavg-32,FedAvg,lr=0.15; batch_size=16; work=allowance,101,0.556348,3725600,21100,FedAvg tuning
-fedavg-32,FedAvg,lr=0.15; batch_size=16; work=allowance,202,0.724679,3725600,21100,FedAvg tuning
-fedavg-32,FedAvg,lr=0.15; batch_size=16; work=allowance,303,0.422967,3725600,21100,FedAvg tuning
-fedavg-33,FedAvg,lr=0.15; batch_size=32; work=epoch,101,0.688302,3725600,8674,FedAvg tuning
-fedavg-33,FedAvg,lr=0.15; batch_size=32; work=epoch,202,0.664765,3725600,8674,FedAvg tuning
-fedavg-33,FedAvg,lr=0.15; batch_size=32; work=epoch,303,0.490728,3725600,8674,FedAvg tuning
-fedavg-34,FedAvg,lr=0.15; batch_size=32; work=allowance,101,0.575606,3725600,21100,FedAvg tuning
-fedavg-34,FedAvg,lr=0.15; batch_size=32; work=allowance,202,0.691155,3725600,21100,FedAvg tuning
-fedavg-34,FedAvg,lr=0.15; batch_size=32; work=allowance,303,0.617689,3725600,21100,FedAvg tuning
-fedavg-35,FedAvg,lr=0.15; batch_size=64; work=epoch,101,0.582739,3725600,8674,FedAvg tuning
-fedavg-35,FedAvg,lr=0.15; batch_size=64; work=epoch,202,0.590585,3725600,8674,FedAvg tuning
-fedavg-35,FedAvg,lr=0.15; batch_size=64; work=epoch,303,0.5,3725600,8674,FedAvg tuning
-fedavg-36,FedAvg,lr=0.15; batch_size=64; work=allowance,101,0.67475,3725600,21100,FedAvg tuning
-fedavg-36,FedAvg,lr=0.15; batch_size=64; work=allowance,202,0.557061,3725600,21100,FedAvg tuning
-fedavg-36,FedAvg,lr=0.15; batch_size=64; work=allowance,303,0.587732,3725600,21100,FedAvg tuning
-fedavg-37,FedAvg,lr=0.2; batch_size=16; work=epoch,101,0.341655,3725600,8674,FedAvg tuning
-fedavg-37,FedAvg,lr=0.2; batch_size=16; work=epoch,202,0.330243,3725600,8674,FedAvg tuning
-fedavg-37,FedAvg,lr=0.2; batch_size=16; work=epoch,303,0.436519,3725600,8674,FedAvg tuning
-fedavg-38,FedAvg,lr=0.2; batch_size=16; work=allowance,101,0.276034,3725600,21100,FedAvg tuning
-fedavg-38,FedAvg,lr=0.2; batch_size=16; work=allowance,202,0.297432,3725600,21100,FedAvg tuning
-fedavg-38,FedAvg,lr=0.2; batch_size=16; work=allowance,303,0.374465,3725600,21100,FedAvg tuning
-fedavg-39,FedAvg,lr=0.2; batch_size=32; work=epoch,101,0.399429,3725600,8674,FedAvg tuning
-fedavg-39,FedAvg,lr=0.2; batch_size=32; work=epoch,202,0.691869,3725600,8674,FedAvg tuning
-fedavg-39,FedAvg,lr=0.2; batch_size=32; work=epoch,303,0.466476,3725600,8674,FedAvg tuning
-fedavg-40,FedAvg,lr=0.2; batch_size=32; work=allowance,101,0.507846,3725600,21100,FedAvg tuning
-fedavg-40,FedAvg,lr=0.2; batch_size=32; work=allowance,202,0.347361,3725600,21100,FedAvg tuning
-fedavg-40,FedAvg,lr=0.2; batch_size=32; work=allowance,303,0.542083,3725600,21100,FedAvg tuning
-fedavg-41,FedAvg,lr=0.2; batch_size=64; work=epoch,101,0.559201,3725600,8674,FedAvg tuning
-fedavg-41,FedAvg,lr=0.2; batch_size=64; work=epoch,202,0.396576,3725600,8674,FedAvg tuning
-fedavg-41,FedAvg,lr=0.2; batch_size=64; work=epoch,303,0.424394,3725600,8674,FedAvg tuning
-fedavg-42,FedAvg,lr=0.2; batch_size=64; work=allowance,101,0.539943,3725600,21100,FedAvg tuning
-fedavg-42,FedAvg,lr=0.2; batch_size=64; work=allowance,202,0.484308,3725600,21100,FedAvg tuning
-fedavg-42,FedAvg,lr=0.2; batch_size=64; work=allowance,303,0.373039,3725600,21100,FedAvg tuning
-fedavg-43,FedAvg,lr=0.3; batch_size=16; work=epoch,101,0.176177,3725600,8674,FedAvg tuning
-fedavg-43,FedAvg,lr=0.3; batch_size=16; work=epoch,202,0.291013,3725600,8674,FedAvg tuning
-fedavg-43,FedAvg,lr=0.3; batch_size=16; work=epoch,303,0.176177,3725600,8674,FedAvg tuning
-fedavg-44,FedAvg,lr=0.3; batch_size=16; work=allowance,101,0.202568,3725600,21100,FedAvg tuning
-fedavg-44,FedAvg,lr=0.3; batch_size=16; work=allowance,202,0.182596,3725600,21100,FedAvg tuning
-fedavg-44,FedAvg,lr=0.3; batch_size=16; work=allowance,303,0.188302,3725600,21100,FedAvg tuning
-fedavg-45,FedAvg,lr=0.3; batch_size=32; work=epoch,101,0.372325,3725600,8674,FedAvg tuning
-fedavg-45,FedAvg,lr=0.3; batch_size=32; work=epoch,202,0.268902,3725600,8674,FedAvg tuning
-fedavg-45,FedAvg,lr=0.3; batch_size=32; work=epoch,303,0.291726,3725600,8674,FedAvg tuning
-fedavg-46,FedAvg,lr=0.3; batch_size=32; work=allowance,101,0.221826,3725600,21100,FedAvg tuning
-fedavg-46,FedAvg,lr=0.3; batch_size=32; work=allowance,202,0.282454,3725600,21100,FedAvg tuning
-fedavg-46,FedAvg,lr=0.3; batch_size=32; work=allowance,303,0.199715,3725600,21100,FedAvg tuning
-fedavg-47,FedAvg,lr=0.3; batch_size=64; work=epoch,101,0.342368,3725600,8674,FedAvg tuning
-fedavg-47,FedAvg,lr=0.3; batch_size=64; work=epoch,202,0.32525,3725600,8674,FedAvg tuning
-fedavg-47,FedAvg,lr=0.3; batch_size=64; work=epoch,303,0.361626,3725600,8674,FedAvg tuning
-fedavg-48,FedAvg,lr=0.3; batch_size=64; work=allowance,101,0.254636,3725600,21100,FedAvg tuning
-fedavg-48,FedAvg,lr=0.3; batch_size=64; work=allowance,202,0.189016,3725600,21100,FedAvg tuning
-fedavg-48,FedAvg,lr=0.3; batch_size=64; work=allowance,303,0.184023,3725600,21100,FedAvg tuning
-fedavg-49,FedAvg,lr=0.5; batch_size=16; work=epoch,101,0.17689,3725600,8674,FedAvg tuning
-fedavg-49,FedAvg,lr=0.5; batch_size=16; work=epoch,202,0.184023,3725600,8674,FedAvg tuning
-fedavg-49,FedAvg,lr=0.5; batch_size=16; work=epoch,303,0.176177,3725600,8674,FedAvg tuning
-fedavg-50,FedAvg,lr=0.5; batch_size=16; work=allowance,101,0.177603,3725600,21100,FedAvg tuning
-fedavg-50,FedAvg,lr=0.5; batch_size=16; work=allowance,202,0.186163,3725600,21100,FedAvg tuning
-fedavg-50,FedAvg,lr=0.5; batch_size=16; work=allowance,303,0.176177,3725600,21100,FedAvg tuning
-fedavg-51,FedAvg,lr=0.5; batch_size=32; work=epoch,101,0.176177,3725600,8674,FedAvg tuning
-fedavg-51,FedAvg,lr=0.5; batch_size=32; work=epoch,202,0.179743,3725600,8674,FedAvg tuning
-fedavg-51,FedAvg,lr=0.5; batch_size=32; work=epoch,303,0.177603,3725600,8674,FedAvg tuning
-fedavg-52,FedAvg,lr=0.5; batch_size=32; work=allowance,101,0.177603,3725600,21100,FedAvg tuning
-fedavg-52,FedAvg,lr=0.5; batch_size=32; work=allowance,202,0.176177,3725600,21100,FedAvg tuning
-fedavg-52,FedAvg,lr=0.5; batch_size=32; work=allowance,303,0.176177,3725600,21100,FedAvg tuning
-fedavg-53,FedAvg,lr=0.5; batch_size=64; work=epoch,101,0.177603,3725600,8674,FedAvg tuning
-fedavg-53,FedAvg,lr=0.5; batch_size=64; work=epoch,202,0.17689,3725600,8674,FedAvg tuning
-fedavg-53,FedAvg,lr=0.5; batch_size=64; work=epoch,303,0.189016,3725600,8674,FedAvg tuning
-fedavg-54,FedAvg,lr=0.5; batch_size=64; work=allowance,101,0.190442,3725600,21100,FedAvg tuning
-fedavg-54,FedAvg,lr=0.5; batch_size=64; work=allowance,202,0.176177,3725600,21100,FedAvg tuning
-fedavg-54,FedAvg,lr=0.5; batch_size=64; work=allowance,303,0.179743,3725600,21100,FedAvg tuning
-fedavg-55,FedAvg,lr=1.0; batch_size=16; work=epoch,101,0.17689,3725600,8674,FedAvg tuning
-fedavg-55,FedAvg,lr=1.0; batch_size=16; work=epoch,202,0.176177,3725600,8674,FedAvg tuning
-fedavg-55,FedAvg,lr=1.0; batch_size=16; work=epoch,303,0.176177,3725600,8674,FedAvg tuning
-fedavg-56,FedAvg,lr=1.0; batch_size=16; work=allowance,101,0.176177,3725600,21100,FedAvg tuning
-fedavg-56,FedAvg,lr=1.0; batch_size=16; work=allowance,202,0.176177,3725600,21100,FedAvg tuning
-fedavg-56,FedAvg,lr=1.0; batch_size=16; work=allowance,303,0.194009,3725600,21100,FedAvg tuning
-fedavg-57,FedAvg,lr=1.0; batch_size=32; work=epoch,101,0.176177,3725600,8674,FedAvg tuning
-fedavg-57,FedAvg,lr=1.0; batch_size=32; work=epoch,202,0.17689,3725600,8674,FedAvg tuning
-fedavg-57,FedAvg,lr=1.0; batch_size=32; work=epoch,303,0.176177,3725600,8674,FedAvg tuning
-fedavg-58,FedAvg,lr=1.0; batch_size=32; work=allowance,101,0.176177,3725600,21100,FedAvg tuning
-fedavg-58,FedAvg,lr=1.0; batch_size=32; work=allowance,202,0.176177,3725600,21100,FedAvg tuning
-fedavg-58,FedAvg,lr=1.0; batch_size=32; work=allowance,303,0.176177,3725600,21100,FedAvg tuning
-fedavg-59,FedAvg,lr=1.0; batch_size=64; work=epoch,101,0.17689,3725600,8674,FedAvg tuning
-fedavg-59,FedAvg,lr=1.0; batch_size=64; work=epoch,202,0.176177,3725600,8674,FedAvg tuning
-fedavg-59,FedAvg,lr=1.0; batch_size=64; work=epoch,303,0.176177,3725600,8674,FedAvg tuning
-fedavg-60,FedAvg,lr=1.0; batch_size=64; work=allowance,101,0.176177,3725600,21100,FedAvg tuning
-fedavg-60,FedAvg,lr=1.0; batch_size=64; work=allowance,202,0.17689,3725600,21100,FedAvg tuning
-fedavg-60,FedAvg,lr=1.0; batch_size=64; work=allowance,303,0.179743,3725600,21100,FedAvg tuning
+fedavg-01,FedAvg,lr=0.03; batch_size=16; work=epoch,101,0.712554,3725600,8674,FedAvg tuning
+fedavg-01,FedAvg,lr=0.03; batch_size=16; work=epoch,202,0.799572,3725600,8674,FedAvg tuning
+fedavg-01,FedAvg,lr=0.03; batch_size=16; work=epoch,303,0.676177,3725600,8674,FedAvg tuning
+fedavg-02,FedAvg,lr=0.03; batch_size=16; work=allowance,101,0.801712,3725600,21100,FedAvg tuning
+fedavg-02,FedAvg,lr=0.03; batch_size=16; work=allowance,202,0.827389,3725600,21100,FedAvg tuning
+fedavg-02,FedAvg,lr=0.03; batch_size=16; work=allowance,303,0.71398,3725600,21100,FedAvg tuning
+fedavg-03,FedAvg,lr=0.03; batch_size=64; work=epoch,101,0.667618,3725600,8674,supplied reference settings
+fedavg-03,FedAvg,lr=0.03; batch_size=64; work=epoch,202,0.549929,3725600,8674,supplied reference settings
+fedavg-03,FedAvg,lr=0.03; batch_size=64; work=epoch,303,0.374465,3725600,8674,supplied reference settings
+fedavg-04,FedAvg,lr=0.03; batch_size=64; work=allowance,101,0.768188,3725600,21100,FedAvg tuning
+fedavg-04,FedAvg,lr=0.03; batch_size=64; work=allowance,202,0.737518,3725600,21100,FedAvg tuning
+fedavg-04,FedAvg,lr=0.03; batch_size=64; work=allowance,303,0.696148,3725600,21100,FedAvg tuning
+fedavg-05,FedAvg,lr=0.05; batch_size=16; work=epoch,101,0.720399,3725600,8674,FedAvg tuning
+fedavg-05,FedAvg,lr=0.05; batch_size=16; work=epoch,202,0.808845,3725600,8674,FedAvg tuning
+fedavg-05,FedAvg,lr=0.05; batch_size=16; work=epoch,303,0.701854,3725600,8674,FedAvg tuning
+fedavg-06,FedAvg,lr=0.05; batch_size=16; work=allowance,101,0.82525,3725600,21100,FedAvg tuning
+fedavg-06,FedAvg,lr=0.05; batch_size=16; work=allowance,202,0.834522,3725600,21100,FedAvg tuning
+fedavg-06,FedAvg,lr=0.05; batch_size=16; work=allowance,303,0.719686,3725600,21100,FedAvg tuning
+fedavg-07,FedAvg,lr=0.05; batch_size=64; work=epoch,101,0.626961,3725600,8674,FedAvg tuning
+fedavg-07,FedAvg,lr=0.05; batch_size=64; work=epoch,202,0.557775,3725600,8674,FedAvg tuning
+fedavg-07,FedAvg,lr=0.05; batch_size=64; work=epoch,303,0.500713,3725600,8674,FedAvg tuning
+fedavg-08,FedAvg,lr=0.05; batch_size=64; work=allowance,101,0.729672,3725600,21100,FedAvg tuning
+fedavg-08,FedAvg,lr=0.05; batch_size=64; work=allowance,202,0.738944,3725600,21100,FedAvg tuning
+fedavg-08,FedAvg,lr=0.05; batch_size=64; work=allowance,303,0.687589,3725600,21100,FedAvg tuning
+fedavg-09,FedAvg,lr=0.1; batch_size=16; work=epoch,101,0.724679,3725600,8674,FedAvg tuning
+fedavg-09,FedAvg,lr=0.1; batch_size=16; work=epoch,202,0.7097,3725600,8674,FedAvg tuning
+fedavg-09,FedAvg,lr=0.1; batch_size=16; work=epoch,303,0.713267,3725600,8674,FedAvg tuning
+fedavg-10,FedAvg,lr=0.1; batch_size=16; work=allowance,101,0.710414,3725600,21100,FedAvg tuning
+fedavg-10,FedAvg,lr=0.1; batch_size=16; work=allowance,202,0.820257,3725600,21100,FedAvg tuning
+fedavg-10,FedAvg,lr=0.1; batch_size=16; work=allowance,303,0.82311,3725600,21100,FedAvg tuning
+fedavg-11,FedAvg,lr=0.1; batch_size=64; work=epoch,101,0.564194,3725600,8674,FedAvg tuning
+fedavg-11,FedAvg,lr=0.1; batch_size=64; work=epoch,202,0.53923,3725600,8674,FedAvg tuning
+fedavg-11,FedAvg,lr=0.1; batch_size=64; work=epoch,303,0.457917,3725600,8674,FedAvg tuning
+fedavg-12,FedAvg,lr=0.1; batch_size=64; work=allowance,101,0.813837,3725600,21100,FedAvg tuning
+fedavg-12,FedAvg,lr=0.1; batch_size=64; work=allowance,202,0.707561,3725600,21100,FedAvg tuning
+fedavg-12,FedAvg,lr=0.1; batch_size=64; work=allowance,303,0.714693,3725600,21100,FedAvg tuning
 frozen,QuantFedAvgM-AdamLocal,rounds=40; budget_bytes=4194304; batch_size=32; local_opt=adam; client_lr=0.01; client_momentum=0.0; lr_schedule=cosine; lr_min_frac=0.03; label_smoothing=0.1; local_work=allowance; server_lr=1.0; server_momentum=0.7; codec=quant; down_bits=7; up_bits=3; stochastic_up=True; error_feedback=True,101,0.939372,4151700,168900,submitted configuration
 frozen,QuantFedAvgM-AdamLocal,rounds=40; budget_bytes=4194304; batch_size=32; local_opt=adam; client_lr=0.01; client_momentum=0.0; lr_schedule=cosine; lr_min_frac=0.03; label_smoothing=0.1; local_work=allowance; server_lr=1.0; server_momentum=0.7; codec=quant; down_bits=7; up_bits=3; stochastic_up=True; error_feedback=True,202,0.92368,4151700,168900,submitted configuration
 frozen,QuantFedAvgM-AdamLocal,rounds=40; budget_bytes=4194304; batch_size=32; local_opt=adam; client_lr=0.01; client_momentum=0.0; lr_schedule=cosine; lr_min_frac=0.03; label_smoothing=0.1; local_work=allowance; server_lr=1.0; server_momentum=0.7; codec=quant; down_bits=7; up_bits=3; stochastic_up=True; error_feedback=True,303,0.933666,4151700,168900,submitted configuration
@@ -209,6 +65,222 @@ ablation-08,QuantFedAvgM-AdamLocal,lr_schedule=constant,303,0.918688,4151700,168
 ablation-09,QuantFedAvgM-AdamLocal,label_smoothing=0.0,101,0.88873,4151700,168900,"ablation, not tuning: no label smoothing"
 ablation-09,QuantFedAvgM-AdamLocal,label_smoothing=0.0,202,0.883738,4151700,168900,"ablation, not tuning: no label smoothing"
 ablation-09,QuantFedAvgM-AdamLocal,label_smoothing=0.0,303,0.900143,4151700,168900,"ablation, not tuning: no label smoothing"
+declared-01,QuantFedAvgM,settings=base,101,0.939372,4151700,168900,declared search
+declared-01,QuantFedAvgM,settings=base,202,0.92368,4151700,168900,declared search
+declared-01,QuantFedAvgM,settings=base,303,0.933666,4151700,168900,declared search
+declared-02,QuantFedAvgM,client_lr=0.003,101,0.918688,4151700,168900,declared search
+declared-02,QuantFedAvgM,client_lr=0.003,202,0.926534,4151700,168900,declared search
+declared-02,QuantFedAvgM,client_lr=0.003,303,0.928673,4151700,168900,declared search
+declared-03,QuantFedAvgM,client_lr=0.03,101,0.470756,4151700,168900,declared search
+declared-03,QuantFedAvgM,client_lr=0.03,202,0.838088,4151700,168900,declared search
+declared-03,QuantFedAvgM,client_lr=0.03,303,0.559914,4151700,168900,declared search
+declared-04,QuantFedAvgM,batch_size=16,101,0.928673,4151700,168900,declared search
+declared-04,QuantFedAvgM,batch_size=16,202,0.932953,4151700,168900,declared search
+declared-04,QuantFedAvgM,batch_size=16,303,0.909415,4151700,168900,declared search
+declared-05,QuantFedAvgM,batch_size=64,101,0.928673,4151700,168900,declared search
+declared-05,QuantFedAvgM,batch_size=64,202,0.92368,4151700,168900,declared search
+declared-05,QuantFedAvgM,batch_size=64,303,0.921541,4151700,168900,declared search
+declared-06,QuantFedAvgM,label_smoothing=0.0,101,0.88873,4151700,168900,declared search
+declared-06,QuantFedAvgM,label_smoothing=0.0,202,0.883738,4151700,168900,declared search
+declared-06,QuantFedAvgM,label_smoothing=0.0,303,0.900143,4151700,168900,declared search
+declared-07,QuantFedAvgM,label_smoothing=0.2,101,0.9301,4151700,168900,declared search
+declared-07,QuantFedAvgM,label_smoothing=0.2,202,0.922254,4151700,168900,declared search
+declared-07,QuantFedAvgM,label_smoothing=0.2,303,0.938659,4151700,168900,declared search
+declared-08,QuantFedAvgM,server_momentum=0.0,101,0.912981,4151700,168900,declared search
+declared-08,QuantFedAvgM,server_momentum=0.0,202,0.919401,4151700,168900,declared search
+declared-08,QuantFedAvgM,server_momentum=0.0,303,0.909415,4151700,168900,declared search
+declared-09,QuantFedAvgM,server_momentum=0.9,101,0.457204,4151700,168900,declared search
+declared-09,QuantFedAvgM,server_momentum=0.9,202,0.703281,4151700,168900,declared search
+declared-09,QuantFedAvgM,server_momentum=0.9,303,0.772468,4151700,168900,declared search
+declared-10,QuantFedAvgM,down_bits=8; up_bits=4,101,0.92796,4141350,140250,declared search
+declared-10,QuantFedAvgM,down_bits=8; up_bits=4,202,0.931526,4141350,140250,declared search
+declared-10,QuantFedAvgM,down_bits=8; up_bits=4,303,0.931526,4141350,140250,declared search
+declared-11,QuantFedAvgM,lr_schedule=constant,101,0.9301,4151700,168900,declared search
+declared-11,QuantFedAvgM,lr_schedule=constant,202,0.926534,4151700,168900,declared search
+declared-11,QuantFedAvgM,lr_schedule=constant,303,0.918688,4151700,168900,declared search
+declared-12,QuantFedAvgM,local_opt=sgd; client_lr=0.05; client_momentum=0.9,101,0.910128,4151700,168900,declared search
+declared-12,QuantFedAvgM,local_opt=sgd; client_lr=0.05; client_momentum=0.9,202,0.906562,4151700,168900,declared search
+declared-12,QuantFedAvgM,local_opt=sgd; client_lr=0.05; client_momentum=0.9,303,0.902282,4151700,168900,declared search
+earlier-fedavg-01,FedAvg,lr=0.01; batch_size=16; work=epoch,101,0.702568,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-01,FedAvg,lr=0.01; batch_size=16; work=epoch,202,0.68331,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-01,FedAvg,lr=0.01; batch_size=16; work=epoch,303,0.607703,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-02,FedAvg,lr=0.01; batch_size=16; work=allowance,101,0.791726,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-02,FedAvg,lr=0.01; batch_size=16; work=allowance,202,0.768188,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-02,FedAvg,lr=0.01; batch_size=16; work=allowance,303,0.756063,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-03,FedAvg,lr=0.01; batch_size=32; work=epoch,101,0.60913,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-03,FedAvg,lr=0.01; batch_size=32; work=epoch,202,0.483595,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-03,FedAvg,lr=0.01; batch_size=32; work=epoch,303,0.354494,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-04,FedAvg,lr=0.01; batch_size=32; work=allowance,101,0.736805,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-04,FedAvg,lr=0.01; batch_size=32; work=allowance,202,0.685449,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-04,FedAvg,lr=0.01; batch_size=32; work=allowance,303,0.728245,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-05,FedAvg,lr=0.01; batch_size=64; work=epoch,101,0.42796,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-05,FedAvg,lr=0.01; batch_size=64; work=epoch,202,0.21826,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-05,FedAvg,lr=0.01; batch_size=64; work=epoch,303,0.291726,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-06,FedAvg,lr=0.01; batch_size=64; work=allowance,101,0.649073,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-06,FedAvg,lr=0.01; batch_size=64; work=allowance,202,0.547076,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-06,FedAvg,lr=0.01; batch_size=64; work=allowance,303,0.547789,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-07,FedAvg,lr=0.02; batch_size=16; work=epoch,101,0.723966,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-07,FedAvg,lr=0.02; batch_size=16; work=epoch,202,0.756776,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-07,FedAvg,lr=0.02; batch_size=16; work=epoch,303,0.673324,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-08,FedAvg,lr=0.02; batch_size=16; work=allowance,101,0.805278,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-08,FedAvg,lr=0.02; batch_size=16; work=allowance,202,0.810271,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-08,FedAvg,lr=0.02; batch_size=16; work=allowance,303,0.730385,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-09,FedAvg,lr=0.02; batch_size=32; work=epoch,101,0.688302,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-09,FedAvg,lr=0.02; batch_size=32; work=epoch,202,0.694009,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-09,FedAvg,lr=0.02; batch_size=32; work=epoch,303,0.554922,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-10,FedAvg,lr=0.02; batch_size=32; work=allowance,101,0.78816,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-10,FedAvg,lr=0.02; batch_size=32; work=allowance,202,0.792439,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-10,FedAvg,lr=0.02; batch_size=32; work=allowance,303,0.776034,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-11,FedAvg,lr=0.02; batch_size=64; work=epoch,101,0.614836,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-11,FedAvg,lr=0.02; batch_size=64; work=epoch,202,0.474322,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-11,FedAvg,lr=0.02; batch_size=64; work=epoch,303,0.328103,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-12,FedAvg,lr=0.02; batch_size=64; work=allowance,101,0.754636,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-12,FedAvg,lr=0.02; batch_size=64; work=allowance,202,0.689016,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-12,FedAvg,lr=0.02; batch_size=64; work=allowance,303,0.719686,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-13,FedAvg,lr=0.03; batch_size=16; work=epoch,101,0.712554,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-13,FedAvg,lr=0.03; batch_size=16; work=epoch,202,0.799572,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-13,FedAvg,lr=0.03; batch_size=16; work=epoch,303,0.676177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-14,FedAvg,lr=0.03; batch_size=16; work=allowance,101,0.801712,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-14,FedAvg,lr=0.03; batch_size=16; work=allowance,202,0.827389,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-14,FedAvg,lr=0.03; batch_size=16; work=allowance,303,0.71398,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-15,FedAvg,lr=0.03; batch_size=32; work=epoch,101,0.711127,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-15,FedAvg,lr=0.03; batch_size=32; work=epoch,202,0.733952,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-15,FedAvg,lr=0.03; batch_size=32; work=epoch,303,0.671897,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-16,FedAvg,lr=0.03; batch_size=32; work=allowance,101,0.800285,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-16,FedAvg,lr=0.03; batch_size=32; work=allowance,202,0.796719,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-16,FedAvg,lr=0.03; batch_size=32; work=allowance,303,0.766048,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-17,FedAvg,lr=0.03; batch_size=64; work=epoch,101,0.667618,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-17,FedAvg,lr=0.03; batch_size=64; work=epoch,202,0.549929,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-17,FedAvg,lr=0.03; batch_size=64; work=epoch,303,0.374465,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-18,FedAvg,lr=0.03; batch_size=64; work=allowance,101,0.768188,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-18,FedAvg,lr=0.03; batch_size=64; work=allowance,202,0.737518,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-18,FedAvg,lr=0.03; batch_size=64; work=allowance,303,0.696148,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-19,FedAvg,lr=0.05; batch_size=16; work=epoch,101,0.720399,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-19,FedAvg,lr=0.05; batch_size=16; work=epoch,202,0.808845,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-19,FedAvg,lr=0.05; batch_size=16; work=epoch,303,0.701854,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-20,FedAvg,lr=0.05; batch_size=16; work=allowance,101,0.82525,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-20,FedAvg,lr=0.05; batch_size=16; work=allowance,202,0.834522,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-20,FedAvg,lr=0.05; batch_size=16; work=allowance,303,0.719686,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-21,FedAvg,lr=0.05; batch_size=32; work=epoch,101,0.727532,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-21,FedAvg,lr=0.05; batch_size=32; work=epoch,202,0.778887,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-21,FedAvg,lr=0.05; batch_size=32; work=epoch,303,0.652639,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-22,FedAvg,lr=0.05; batch_size=32; work=allowance,101,0.799572,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-22,FedAvg,lr=0.05; batch_size=32; work=allowance,202,0.815264,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-22,FedAvg,lr=0.05; batch_size=32; work=allowance,303,0.733952,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-23,FedAvg,lr=0.05; batch_size=64; work=epoch,101,0.626961,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-23,FedAvg,lr=0.05; batch_size=64; work=epoch,202,0.557775,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-23,FedAvg,lr=0.05; batch_size=64; work=epoch,303,0.500713,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-24,FedAvg,lr=0.05; batch_size=64; work=allowance,101,0.729672,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-24,FedAvg,lr=0.05; batch_size=64; work=allowance,202,0.738944,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-24,FedAvg,lr=0.05; batch_size=64; work=allowance,303,0.687589,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-25,FedAvg,lr=0.1; batch_size=16; work=epoch,101,0.724679,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-25,FedAvg,lr=0.1; batch_size=16; work=epoch,202,0.7097,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-25,FedAvg,lr=0.1; batch_size=16; work=epoch,303,0.713267,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-26,FedAvg,lr=0.1; batch_size=16; work=allowance,101,0.710414,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-26,FedAvg,lr=0.1; batch_size=16; work=allowance,202,0.820257,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-26,FedAvg,lr=0.1; batch_size=16; work=allowance,303,0.82311,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-27,FedAvg,lr=0.1; batch_size=32; work=epoch,101,0.718973,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-27,FedAvg,lr=0.1; batch_size=32; work=epoch,202,0.684736,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-27,FedAvg,lr=0.1; batch_size=32; work=epoch,303,0.654066,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-28,FedAvg,lr=0.1; batch_size=32; work=allowance,101,0.78388,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-28,FedAvg,lr=0.1; batch_size=32; work=allowance,202,0.810984,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-28,FedAvg,lr=0.1; batch_size=32; work=allowance,303,0.703994,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-29,FedAvg,lr=0.1; batch_size=64; work=epoch,101,0.564194,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-29,FedAvg,lr=0.1; batch_size=64; work=epoch,202,0.53923,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-29,FedAvg,lr=0.1; batch_size=64; work=epoch,303,0.457917,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-30,FedAvg,lr=0.1; batch_size=64; work=allowance,101,0.813837,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-30,FedAvg,lr=0.1; batch_size=64; work=allowance,202,0.707561,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-30,FedAvg,lr=0.1; batch_size=64; work=allowance,303,0.714693,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-31,FedAvg,lr=0.15; batch_size=16; work=epoch,101,0.485735,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-31,FedAvg,lr=0.15; batch_size=16; work=epoch,202,0.395863,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-31,FedAvg,lr=0.15; batch_size=16; work=epoch,303,0.472183,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-32,FedAvg,lr=0.15; batch_size=16; work=allowance,101,0.556348,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-32,FedAvg,lr=0.15; batch_size=16; work=allowance,202,0.724679,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-32,FedAvg,lr=0.15; batch_size=16; work=allowance,303,0.422967,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-33,FedAvg,lr=0.15; batch_size=32; work=epoch,101,0.688302,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-33,FedAvg,lr=0.15; batch_size=32; work=epoch,202,0.664765,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-33,FedAvg,lr=0.15; batch_size=32; work=epoch,303,0.490728,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-34,FedAvg,lr=0.15; batch_size=32; work=allowance,101,0.575606,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-34,FedAvg,lr=0.15; batch_size=32; work=allowance,202,0.691155,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-34,FedAvg,lr=0.15; batch_size=32; work=allowance,303,0.617689,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-35,FedAvg,lr=0.15; batch_size=64; work=epoch,101,0.582739,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-35,FedAvg,lr=0.15; batch_size=64; work=epoch,202,0.590585,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-35,FedAvg,lr=0.15; batch_size=64; work=epoch,303,0.5,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-36,FedAvg,lr=0.15; batch_size=64; work=allowance,101,0.67475,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-36,FedAvg,lr=0.15; batch_size=64; work=allowance,202,0.557061,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-36,FedAvg,lr=0.15; batch_size=64; work=allowance,303,0.587732,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-37,FedAvg,lr=0.2; batch_size=16; work=epoch,101,0.341655,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-37,FedAvg,lr=0.2; batch_size=16; work=epoch,202,0.330243,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-37,FedAvg,lr=0.2; batch_size=16; work=epoch,303,0.436519,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-38,FedAvg,lr=0.2; batch_size=16; work=allowance,101,0.276034,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-38,FedAvg,lr=0.2; batch_size=16; work=allowance,202,0.297432,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-38,FedAvg,lr=0.2; batch_size=16; work=allowance,303,0.374465,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-39,FedAvg,lr=0.2; batch_size=32; work=epoch,101,0.399429,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-39,FedAvg,lr=0.2; batch_size=32; work=epoch,202,0.691869,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-39,FedAvg,lr=0.2; batch_size=32; work=epoch,303,0.466476,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-40,FedAvg,lr=0.2; batch_size=32; work=allowance,101,0.507846,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-40,FedAvg,lr=0.2; batch_size=32; work=allowance,202,0.347361,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-40,FedAvg,lr=0.2; batch_size=32; work=allowance,303,0.542083,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-41,FedAvg,lr=0.2; batch_size=64; work=epoch,101,0.559201,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-41,FedAvg,lr=0.2; batch_size=64; work=epoch,202,0.396576,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-41,FedAvg,lr=0.2; batch_size=64; work=epoch,303,0.424394,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-42,FedAvg,lr=0.2; batch_size=64; work=allowance,101,0.539943,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-42,FedAvg,lr=0.2; batch_size=64; work=allowance,202,0.484308,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-42,FedAvg,lr=0.2; batch_size=64; work=allowance,303,0.373039,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-43,FedAvg,lr=0.3; batch_size=16; work=epoch,101,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-43,FedAvg,lr=0.3; batch_size=16; work=epoch,202,0.291013,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-43,FedAvg,lr=0.3; batch_size=16; work=epoch,303,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-44,FedAvg,lr=0.3; batch_size=16; work=allowance,101,0.202568,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-44,FedAvg,lr=0.3; batch_size=16; work=allowance,202,0.182596,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-44,FedAvg,lr=0.3; batch_size=16; work=allowance,303,0.188302,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-45,FedAvg,lr=0.3; batch_size=32; work=epoch,101,0.372325,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-45,FedAvg,lr=0.3; batch_size=32; work=epoch,202,0.268902,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-45,FedAvg,lr=0.3; batch_size=32; work=epoch,303,0.291726,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-46,FedAvg,lr=0.3; batch_size=32; work=allowance,101,0.221826,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-46,FedAvg,lr=0.3; batch_size=32; work=allowance,202,0.282454,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-46,FedAvg,lr=0.3; batch_size=32; work=allowance,303,0.199715,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-47,FedAvg,lr=0.3; batch_size=64; work=epoch,101,0.342368,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-47,FedAvg,lr=0.3; batch_size=64; work=epoch,202,0.32525,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-47,FedAvg,lr=0.3; batch_size=64; work=epoch,303,0.361626,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-48,FedAvg,lr=0.3; batch_size=64; work=allowance,101,0.254636,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-48,FedAvg,lr=0.3; batch_size=64; work=allowance,202,0.189016,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-48,FedAvg,lr=0.3; batch_size=64; work=allowance,303,0.184023,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-49,FedAvg,lr=0.5; batch_size=16; work=epoch,101,0.17689,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-49,FedAvg,lr=0.5; batch_size=16; work=epoch,202,0.184023,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-49,FedAvg,lr=0.5; batch_size=16; work=epoch,303,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-50,FedAvg,lr=0.5; batch_size=16; work=allowance,101,0.177603,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-50,FedAvg,lr=0.5; batch_size=16; work=allowance,202,0.186163,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-50,FedAvg,lr=0.5; batch_size=16; work=allowance,303,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-51,FedAvg,lr=0.5; batch_size=32; work=epoch,101,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-51,FedAvg,lr=0.5; batch_size=32; work=epoch,202,0.179743,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-51,FedAvg,lr=0.5; batch_size=32; work=epoch,303,0.177603,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-52,FedAvg,lr=0.5; batch_size=32; work=allowance,101,0.177603,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-52,FedAvg,lr=0.5; batch_size=32; work=allowance,202,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-52,FedAvg,lr=0.5; batch_size=32; work=allowance,303,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-53,FedAvg,lr=0.5; batch_size=64; work=epoch,101,0.177603,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-53,FedAvg,lr=0.5; batch_size=64; work=epoch,202,0.17689,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-53,FedAvg,lr=0.5; batch_size=64; work=epoch,303,0.189016,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-54,FedAvg,lr=0.5; batch_size=64; work=allowance,101,0.190442,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-54,FedAvg,lr=0.5; batch_size=64; work=allowance,202,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-54,FedAvg,lr=0.5; batch_size=64; work=allowance,303,0.179743,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-55,FedAvg,lr=1.0; batch_size=16; work=epoch,101,0.17689,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-55,FedAvg,lr=1.0; batch_size=16; work=epoch,202,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-55,FedAvg,lr=1.0; batch_size=16; work=epoch,303,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-56,FedAvg,lr=1.0; batch_size=16; work=allowance,101,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-56,FedAvg,lr=1.0; batch_size=16; work=allowance,202,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-56,FedAvg,lr=1.0; batch_size=16; work=allowance,303,0.194009,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-57,FedAvg,lr=1.0; batch_size=32; work=epoch,101,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-57,FedAvg,lr=1.0; batch_size=32; work=epoch,202,0.17689,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-57,FedAvg,lr=1.0; batch_size=32; work=epoch,303,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-58,FedAvg,lr=1.0; batch_size=32; work=allowance,101,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-58,FedAvg,lr=1.0; batch_size=32; work=allowance,202,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-58,FedAvg,lr=1.0; batch_size=32; work=allowance,303,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-59,FedAvg,lr=1.0; batch_size=64; work=epoch,101,0.17689,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-59,FedAvg,lr=1.0; batch_size=64; work=epoch,202,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-59,FedAvg,lr=1.0; batch_size=64; work=epoch,303,0.176177,3725600,8674,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-60,FedAvg,lr=1.0; batch_size=64; work=allowance,101,0.176177,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-60,FedAvg,lr=1.0; batch_size=64; work=allowance,202,0.17689,3725600,21100,earlier exploratory search (submission/experiments.py)
+earlier-fedavg-60,FedAvg,lr=1.0; batch_size=64; work=allowance,303,0.179743,3725600,21100,earlier exploratory search (submission/experiments.py)
 search-01,QuantFedAvgM (tuning),batch_size=32; client_lr=0.01; weight_decay=0.0; label_smoothing=0.1; work_fraction=1.0; lr_decay=cosine; lr_min_frac=0.1; server_lr=1.0; server_momentum=0.7; down_bits=7; up_bits=3; error_feedback=True; stochastic_up=True; local_opt=adam; prox_mu=0.0; max_epochs=0.0,101,0.920114,4151700,,"replay of exp/sweep.py, group combo"
 search-01,QuantFedAvgM (tuning),batch_size=32; client_lr=0.01; weight_decay=0.0; label_smoothing=0.1; work_fraction=1.0; lr_decay=cosine; lr_min_frac=0.1; server_lr=1.0; server_momentum=0.7; down_bits=7; up_bits=3; error_feedback=True; stochastic_up=True; local_opt=adam; prox_mu=0.0; max_epochs=0.0,202,0.922967,4151700,,"replay of exp/sweep.py, group combo"
 search-01,QuantFedAvgM (tuning),batch_size=32; client_lr=0.01; weight_decay=0.0; label_smoothing=0.1; work_fraction=1.0; lr_decay=cosine; lr_min_frac=0.1; server_lr=1.0; server_momentum=0.7; down_bits=7; up_bits=3; error_feedback=True; stochastic_up=True; local_opt=adam; prox_mu=0.0; max_epochs=0.0,303,0.916548,4151700,,"replay of exp/sweep.py, group combo"

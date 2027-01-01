@@ -1,0 +1,76 @@
+configuration_id,algorithm,configuration,seed,validation_accuracy,bytes,examples_processed,notes
+ours-01,QuantFedAvgM,base,101,0.939372,4151700,168900,declared search
+ours-01,QuantFedAvgM,base,202,0.92368,4151700,168900,declared search
+ours-01,QuantFedAvgM,base,303,0.933666,4151700,168900,declared search
+ours-02,QuantFedAvgM,client_lr=0.003,101,0.918688,4151700,168900,declared search
+ours-02,QuantFedAvgM,client_lr=0.003,202,0.926534,4151700,168900,declared search
+ours-02,QuantFedAvgM,client_lr=0.003,303,0.928673,4151700,168900,declared search
+ours-03,QuantFedAvgM,client_lr=0.03,101,0.470756,4151700,168900,declared search
+ours-03,QuantFedAvgM,client_lr=0.03,202,0.838088,4151700,168900,declared search
+ours-03,QuantFedAvgM,client_lr=0.03,303,0.559914,4151700,168900,declared search
+ours-04,QuantFedAvgM,batch_size=16,101,0.928673,4151700,168900,declared search
+ours-04,QuantFedAvgM,batch_size=16,202,0.932953,4151700,168900,declared search
+ours-04,QuantFedAvgM,batch_size=16,303,0.909415,4151700,168900,declared search
+ours-05,QuantFedAvgM,batch_size=64,101,0.928673,4151700,168900,declared search
+ours-05,QuantFedAvgM,batch_size=64,202,0.92368,4151700,168900,declared search
+ours-05,QuantFedAvgM,batch_size=64,303,0.921541,4151700,168900,declared search
+ours-06,QuantFedAvgM,label_smoothing=0.0,101,0.88873,4151700,168900,declared search
+ours-06,QuantFedAvgM,label_smoothing=0.0,202,0.883738,4151700,168900,declared search
+ours-06,QuantFedAvgM,label_smoothing=0.0,303,0.900143,4151700,168900,declared search
+ours-07,QuantFedAvgM,label_smoothing=0.2,101,0.9301,4151700,168900,declared search
+ours-07,QuantFedAvgM,label_smoothing=0.2,202,0.922254,4151700,168900,declared search
+ours-07,QuantFedAvgM,label_smoothing=0.2,303,0.938659,4151700,168900,declared search
+ours-08,QuantFedAvgM,server_momentum=0.0,101,0.912981,4151700,168900,declared search
+ours-08,QuantFedAvgM,server_momentum=0.0,202,0.919401,4151700,168900,declared search
+ours-08,QuantFedAvgM,server_momentum=0.0,303,0.909415,4151700,168900,declared search
+ours-09,QuantFedAvgM,server_momentum=0.9,101,0.457204,4151700,168900,declared search
+ours-09,QuantFedAvgM,server_momentum=0.9,202,0.703281,4151700,168900,declared search
+ours-09,QuantFedAvgM,server_momentum=0.9,303,0.772468,4151700,168900,declared search
+ours-10,QuantFedAvgM,down_bits=8; up_bits=4,101,0.92796,4141350,140250,declared search
+ours-10,QuantFedAvgM,down_bits=8; up_bits=4,202,0.931526,4141350,140250,declared search
+ours-10,QuantFedAvgM,down_bits=8; up_bits=4,303,0.931526,4141350,140250,declared search
+ours-11,QuantFedAvgM,lr_schedule=constant,101,0.9301,4151700,168900,declared search
+ours-11,QuantFedAvgM,lr_schedule=constant,202,0.926534,4151700,168900,declared search
+ours-11,QuantFedAvgM,lr_schedule=constant,303,0.918688,4151700,168900,declared search
+ours-12,QuantFedAvgM,local_opt=sgd; client_lr=0.05; client_momentum=0.9,101,0.910128,4151700,168900,declared search
+ours-12,QuantFedAvgM,local_opt=sgd; client_lr=0.05; client_momentum=0.9,202,0.906562,4151700,168900,declared search
+ours-12,QuantFedAvgM,local_opt=sgd; client_lr=0.05; client_momentum=0.9,303,0.902282,4151700,168900,declared search
+fedavg-01,FedAvg,lr=0.03; batch_size=16; work=epoch,101,0.712554,3725600,8674,declared search
+fedavg-01,FedAvg,lr=0.03; batch_size=16; work=epoch,202,0.799572,3725600,8674,declared search
+fedavg-01,FedAvg,lr=0.03; batch_size=16; work=epoch,303,0.676177,3725600,8674,declared search
+fedavg-02,FedAvg,lr=0.03; batch_size=16; work=allowance,101,0.801712,3725600,21100,declared search
+fedavg-02,FedAvg,lr=0.03; batch_size=16; work=allowance,202,0.827389,3725600,21100,declared search
+fedavg-02,FedAvg,lr=0.03; batch_size=16; work=allowance,303,0.71398,3725600,21100,declared search
+fedavg-03,FedAvg,lr=0.03; batch_size=64; work=epoch,101,0.667618,3725600,8674,declared search
+fedavg-03,FedAvg,lr=0.03; batch_size=64; work=epoch,202,0.549929,3725600,8674,declared search
+fedavg-03,FedAvg,lr=0.03; batch_size=64; work=epoch,303,0.374465,3725600,8674,declared search
+fedavg-04,FedAvg,lr=0.03; batch_size=64; work=allowance,101,0.768188,3725600,21100,declared search
+fedavg-04,FedAvg,lr=0.03; batch_size=64; work=allowance,202,0.737518,3725600,21100,declared search
+fedavg-04,FedAvg,lr=0.03; batch_size=64; work=allowance,303,0.696148,3725600,21100,declared search
+fedavg-05,FedAvg,lr=0.05; batch_size=16; work=epoch,101,0.720399,3725600,8674,declared search
+fedavg-05,FedAvg,lr=0.05; batch_size=16; work=epoch,202,0.808845,3725600,8674,declared search
+fedavg-05,FedAvg,lr=0.05; batch_size=16; work=epoch,303,0.701854,3725600,8674,declared search
+fedavg-06,FedAvg,lr=0.05; batch_size=16; work=allowance,101,0.82525,3725600,21100,declared search
+fedavg-06,FedAvg,lr=0.05; batch_size=16; work=allowance,202,0.834522,3725600,21100,declared search
+fedavg-06,FedAvg,lr=0.05; batch_size=16; work=allowance,303,0.719686,3725600,21100,declared search
+fedavg-07,FedAvg,lr=0.05; batch_size=64; work=epoch,101,0.626961,3725600,8674,declared search
+fedavg-07,FedAvg,lr=0.05; batch_size=64; work=epoch,202,0.557775,3725600,8674,declared search
+fedavg-07,FedAvg,lr=0.05; batch_size=64; work=epoch,303,0.500713,3725600,8674,declared search
+fedavg-08,FedAvg,lr=0.05; batch_size=64; work=allowance,101,0.729672,3725600,21100,declared search
+fedavg-08,FedAvg,lr=0.05; batch_size=64; work=allowance,202,0.738944,3725600,21100,declared search
+fedavg-08,FedAvg,lr=0.05; batch_size=64; work=allowance,303,0.687589,3725600,21100,declared search
+fedavg-09,FedAvg,lr=0.1; batch_size=16; work=epoch,101,0.724679,3725600,8674,declared search
+fedavg-09,FedAvg,lr=0.1; batch_size=16; work=epoch,202,0.7097,3725600,8674,declared search
+fedavg-09,FedAvg,lr=0.1; batch_size=16; work=epoch,303,0.713267,3725600,8674,declared search
+fedavg-10,FedAvg,lr=0.1; batch_size=16; work=allowance,101,0.710414,3725600,21100,declared search
+fedavg-10,FedAvg,lr=0.1; batch_size=16; work=allowance,202,0.820257,3725600,21100,declared search
+fedavg-10,FedAvg,lr=0.1; batch_size=16; work=allowance,303,0.82311,3725600,21100,declared search
+fedavg-11,FedAvg,lr=0.1; batch_size=64; work=epoch,101,0.564194,3725600,8674,declared search
+fedavg-11,FedAvg,lr=0.1; batch_size=64; work=epoch,202,0.53923,3725600,8674,declared search
+fedavg-11,FedAvg,lr=0.1; batch_size=64; work=epoch,303,0.457917,3725600,8674,declared search
+fedavg-12,FedAvg,lr=0.1; batch_size=64; work=allowance,101,0.813837,3725600,21100,declared search
+fedavg-12,FedAvg,lr=0.1; batch_size=64; work=allowance,202,0.707561,3725600,21100,declared search
+fedavg-12,FedAvg,lr=0.1; batch_size=64; work=allowance,303,0.714693,3725600,21100,declared search
+ablation,QuantFedAvgM,codec=torch; stochastic_up=False; error_feedback=False,101,0.687589,3725600,21100,"ablation, not part of the search"
+ablation,QuantFedAvgM,codec=torch; stochastic_up=False; error_feedback=False,202,0.791726,3725600,21100,"ablation, not part of the search"
+ablation,QuantFedAvgM,codec=torch; stochastic_up=False; error_feedback=False,303,0.819543,3725600,21100,"ablation, not part of the search"

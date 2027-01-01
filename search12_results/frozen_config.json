@@ -1,0 +1,19 @@
+{
+  "rounds": 40,
+  "budget_bytes": 4194304,
+  "batch_size": 32,
+  "local_opt": "adam",
+  "client_lr": 0.01,
+  "client_momentum": 0.0,
+  "lr_schedule": "cosine",
+  "lr_min_frac": 0.03,
+  "label_smoothing": 0.1,
+  "local_work": "allowance",
+  "server_lr": 1.0,
+  "server_momentum": 0.7,
+  "codec": "quant",
+  "down_bits": 7,
+  "up_bits": 3,
+  "stochastic_up": true,
+  "error_feedback": true
+}
