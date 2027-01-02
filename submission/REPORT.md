@@ -4,7 +4,7 @@
 
 - **Team members:** _Thi Minh Anh DO_
 - **Method name:** QuantFedAvgM-AdamLocal (quantized FedAvg with server momentum and Adam local training)
-- **Frozen configuration:** [frozen_config.json](frozen_config.json)
+- **Frozen configuration:** [frozen_config.json](search12_results/frozen_config.json)
 - **Kaggle score:** 0.95102 (Kaggle submission score obtained using the prediction file generated from our selected 12-configuration search. The test labels are not available locally, so this score cannot be independently reproduced from the local dataset.)
 
 Rerun commands, from the project root (the three differ only in `--seed`):
@@ -18,7 +18,7 @@ python submission/train.py --seed 303
 
 Each run writes to `runs/ours_seed<seed>`, which must not already exist. The script imports the instructor's `communication.py` and `tracker.py` without changes, from `pytorch_starter/` or `ref_starter/lab2/src/`. It finds the data at the project root or in `ref_starter/lab2/`; otherwise pass `--data <folder>`.
 
-The script reproduces the Kaggle notebook exactly: for seeds 101, 202 and 303, all 360 message hashes and the prediction file are identical.
+The training script and Kaggle notebook were compared using seeds 101, 202 and 303. In that comparison, the 360 message hashes matched, and the generated prediction files were identical.
 
 ## Hypothesis
 
@@ -134,17 +134,29 @@ With three seeds, differences of about 1 point or less cannot be told apart. **W
 
 Our hyperparameter selection followed a two-stage process. The purpose of the initial exploration was to understand the behaviour of the method and identify promising hyperparameter settings, rather than to select configurations arbitrarily.
 
-**Stage 1: Exploratory investigation.** We initially investigated at least 60 configurations for our method, varying parameters such as client learning rate, batch size, server momentum, label smoothing, quantization precision and learning-rate scheduling. This allowed us to examine how individual design choices and combinations affected validation performance. The initial exploration exceeded the course limit of 12 configurations, and we acknowledge this departure from the stated rule. However, the purpose of this stage was to develop an informed understanding of the hyperparameter space and provide a reasoned basis for narrowing down the search.
+**Stage 1: Exploratory investigation.** We initially investigated at least 60 configurations for our method, varying parameters such as client learning rate, batch size, server momentum, label smoothing, quantization precision and learning-rate scheduling. The aim was to understand the behaviour of the method and the range of plausible settings. This initial exploration exceeded the course limit of 12 configurations, and we acknowledge this departure from the stated rule.
 
-The original outputs of these experiments were not saved. The results in `submission/results/experiment_log.csv` reconstruct the experiments using the earlier harness `exp/fl_core.py`. Since base settings changed between tuning stages, these results should be treated as reconstructions rather than original run records.
+The original outputs of these exploratory runs were not retained. The results in `submission/results/experiment_log.csv` are reconstructions produced using the earlier harness `exp/fl_core.py`; they are not original run records. Because the base settings and implementation changed between tuning stages, these reconstructed results should not be treated as directly comparable to the final implementation.
 
-**Stage 2: Focused 12-configuration search.** Informed by the initial investigation, we narrowed the search to 12 configurations representing promising and relevant hyperparameter choices. These configurations were not selected arbitrarily; they were chosen based on the observations from the exploratory stage and the intended contribution of each hyperparameter. Each configuration was evaluated using seeds 101, 202 and 303. We compared their validation accuracies and used the results to select the final frozen configuration. The complete configuration definitions and results are documented in `notebook/federated_motion_12configs.ipynb`.
+**How the focused search was designed.** The focused search tested selected alternatives around the method's main design choices. The table below describes the rationale for testing each alternative. It does not claim that the original exploratory runs established that a particular value was optimal: the original per-configuration outputs are unavailable, so that stronger claim cannot now be verified.
+
+| Hyperparameter / design choice | Values tested in the focused search | Rationale for including the alternatives |
+|---|---|---|
+| Client learning rate | 0.003 and 0.03, alongside the base setting | Test a lower and a higher learning rate relative to the base learning rate of 0.01. |
+| Batch size | 16 and 64, alongside the base setting | Compare smaller batches, which give more frequent parameter updates, with larger batches. |
+| Server momentum | 0.0 and 0.9, alongside the base setting | Compare no server momentum with a high-momentum setting to assess smoothing of updates under partial participation. |
+| Label smoothing | 0.0 and 0.2, alongside the base setting | Test removing label smoothing and using stronger smoothing relative to the base setting of 0.1. |
+| Quantization precision | 8-bit downlink and 4-bit uplink | Test a different communication-precision trade-off. |
+| Learning-rate schedule | Constant learning rate | Compare the cosine schedule with a constant-rate alternative. |
+| Client optimizer | SGD with momentum 0.9 and learning rate 0.05 | Include an optimizer alternative to the Adam-based base method. |
+
+**Stage 2: Focused 12-configuration search.** We then evaluated 12 configurations, each using seeds 101, 202 and 303. We compared their validation accuracies and selected the frozen configuration from this search. The complete configuration definitions and results are documented in `notebook/federated_motion_12configs.ipynb`. The rationale table above explains the intended comparisons; it should not be read as evidence that the unavailable original exploratory logs demonstrated that the selected values were best.
 
 **Kaggle evaluation.** We generated a submission file using the selected configuration from the focused 12-configuration search. It achieved a Kaggle score of **0.95102**. This is an additional evaluation on the competition test set and is distinct from the validation accuracy used for model selection. Test labels are not available locally, so this score cannot be independently reproduced from the local dataset.
 
-**Experiment log and implementation differences.** The experiment log also contains 60 FedAvg configurations, final runs and ablations. Ablations were not used for hyperparameter selection. The earlier harness differs slightly from the final implementation: the frozen settings score 0.926 in the earlier harness and 0.932 in the final implementation. These results should therefore not be treated as directly interchangeable..
+**Experiment log and implementation differences.** The experiment log also contains 60 FedAvg configurations, final runs and ablations. Ablations were not used for hyperparameter selection. The earlier harness differs slightly from the final implementation: the frozen settings score 0.926 in the earlier harness and 0.932 in the final implementation. These results should therefore not be treated as directly interchangeable.
 
-To regenerate every table and the figure (matplotlib is needed only for the figure):
+To regenerate the tables and figure based on the reconstructed experiment log (matplotlib is needed only for the figure):
 
 ```bash
 python submission/experiments.py --replay-search
