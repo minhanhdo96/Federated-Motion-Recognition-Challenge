@@ -213,5 +213,24 @@ The focused 12-configuration search is documented separately in `notebook/federa
 - No external data, pretrained checkpoints, inference ensembles or state from earlier runs.
 - Optimization uses `train.npz` only. `validation.npz` is used for selection and reporting. `test.npz` features are used only for final predictions.
 
+**Individual Contributions.**
 
-_[Signed by team members]_
+This project was completed by a two-member team. To ensure transparency, the contributions of each member are outlined below.
+
+***Member 1 – Thi Minh Anh DO***
+
+Responsible for the main development and execution of the project, including:
+
+- Reviewing the competition requirements and researching relevant federated learning methods.
+- Designing the proposed federated learning approach and overall system architecture.
+- Implementing the training pipeline, model aggregation strategy, communication-efficient update mechanism, and supporting code.
+- Conducting hyperparameter searches, experiments, and ablation studies.
+- Evaluating and analysing experimental results.
+- Preparing the technical report and maintaining the GitHub repository.
+- Preparing and submitting the Kaggle solution.
+
+***Member 2 – Thanh Phu NGUYEN***
+Contributed primarily by reviewing the project work and providing feedback on the implementation and report.
+
+The main algorithm design, code implementation, experimental execution, result analysis, and report preparation were carried out by Member 1 – Thi Minh Anh DO.
+
