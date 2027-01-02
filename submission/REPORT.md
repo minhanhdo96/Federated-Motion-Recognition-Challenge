@@ -4,7 +4,7 @@
 
 - **Team members:** _Thi Minh Anh DO_
 - **Method name:** QuantFedAvgM-AdamLocal (quantized FedAvg with server momentum and Adam local training)
-- **Frozen configuration:** [frozen_config.json](search12_results/frozen_config.json)
+- **Frozen configuration:** [Frozen configuration](frozen_config.json)
 - **Kaggle score:** 0.95102 (Kaggle submission score obtained using the prediction file generated from our selected 12-configuration search. The test labels are not available locally, so this score cannot be independently reproduced from the local dataset.)
 
 Rerun commands, from the project root (the three differ only in `--seed`):
