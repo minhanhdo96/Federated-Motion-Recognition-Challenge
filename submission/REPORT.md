@@ -2,7 +2,7 @@
 
 ## Team and algorithm
 
-- **Team members:** _Thi Minh Anh DO_
+- **Team members:** _Thi Minh Anh DO - Thanh Phu NGUYEN_
 - **Method name:** QuantFedAvgM-AdamLocal (quantized FedAvg with server momentum and Adam local training)
 - **Frozen configuration:** [Frozen configuration](frozen_config.json)
 - **Kaggle score:** 0.95102 (Kaggle submission score obtained using the prediction file generated from our selected 12-configuration search. The test labels are not available locally, so this score cannot be independently reproduced from the local dataset.)
