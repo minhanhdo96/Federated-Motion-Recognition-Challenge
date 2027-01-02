@@ -162,6 +162,7 @@ To regenerate the tables and figure based on the reconstructed experiment log (m
 python submission/experiments.py --replay-search
 ```
 The focused 12-configuration search is documented separately in `notebook/federated_motion_12configs.ipynb` and can be reproduced by running the notebook with the specified dependencies and seeds.
+
 **Dependencies:** Python 3.12, PyTorch 2.6.0, NumPy 2.2.6 ([requirements.txt](requirements.txt)); matplotlib 3.9.4 for the figure. Results reproduced exactly on a second run on the same machine. Another PyTorch version or platform, including Kaggle, may give slightly different numbers.
 
 ## Limitations
